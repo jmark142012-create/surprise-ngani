@@ -1,0 +1,32 @@
+.music-player {
+    text-align: center;
+    padding: 20px;
+    background: #fff0f3;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.music-player h3 {
+    color: #b22222;
+}
+
+.music-player audio {
+    width: 100%;
+}.disc.playing {
+    animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.hero img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 15px auto;
+}
