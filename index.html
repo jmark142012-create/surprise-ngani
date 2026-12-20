@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#761c2b">
+<title>HAPPY BIRTHDAY AND MERRY CHRISTMAS NHAK🎄</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--red:#8e2638;--deep:#521522;--green:#174b3b;--cream:#fff8ed;--gold:#e9bd68;--ink:#38252a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(circle at 15% 10%,#fff7e8 0,transparent 32%),linear-gradient(145deg,#f8e8d9,#f6eee5 55%,#e8eee4);overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.flake{position:absolute;top:-20px;color:#fff;font-size:12px;opacity:.8;animation:fall linear infinite;text-shadow:0 1px 3px #9b8790}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+main{width:min(920px,92%);margin:auto;padding:34px 0 60px;position:relative;z-index:1}
+.topline{text-align:center;color:var(--red);font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700}
+h1,h2,h3,p{margin-top:0}
+h1,h2,.letter h3{font-family:'Playfair Display',serif}
+h1{font-size:clamp(2.4rem,7vw,4.5rem);line-height:1.08;margin:13px 0;color:var(--deep)}
+h2{font-size:clamp(2rem,5vw,3rem);color:var(--deep);margin-bottom:10px}
+.subtitle{color:#80676a;line-height:1.7}
+.panel{background:rgba(255,253,248,.82);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 60px #6b39401c;border-radius:28px;padding:clamp(24px,5vw,52px);text-align:center;backdrop-filter:blur(10px)}
+.hero{min-height:75vh;display:grid;place-items:center}
+.hero .panel img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    margin: 18px auto;
+    border-radius: 20px;
+}
+.eyebrow{display:inline-block;background:#f5e5d6;color:var(--red);padding:8px 14px;border-radius:99px;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.question{font-size:clamp(1.3rem,3.4vw,1.8rem);margin:18px auto 28px;max-width:560px;line-height:1.45}
+.actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;min-height:58px}
+.btn{border:0;border-radius:999px;padding:14px 28px;font-weight:700;transition:transform .25s,background .25s,box-shadow .25s}
+.yes{background:var(--red);color:white;box-shadow:0 8px 20px #8e26383d}
+.yes:hover{transform:translateY(-2px);background:#a83247}
+.no{background:#eee7e2;color:#735f60}
+.hidden{display:none!important}
+.gift-section{padding-top:35px}
+.gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:34px 0 0}
+.gift-card{border:1px solid #eadbd0;background:#fffaf3;border-radius:22px;padding:24px 14px 20px;transition:transform .25s,box-shadow .25s}
+.gift-card:hover{transform:translateY(-7px);box-shadow:0 16px 30px #632d351b}
+.gift-emoji{font-size:clamp:;(3.5rem,8vw,5.5rem);display:block;filter:drop-shadow(0 8px 5px #48202b24);animation:bob 3s ease-in-out infinite}
+.gift-card:nth-child(2) .gift-emoji{animation-delay:.4s}.gift-card:nth-child(3) .gift-emoji{animation-delay:.8s}
+@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}
+.gift-card h3{font-family:'Playfair Display',serif;color:var(--deep);font-size:1.3rem;margin:15px 0 7px}
+.gift-card p{font-size:.88rem;color:#80676a;min-height:40px;line-height:1.5}
+.open-btn{background:var(--green);color:white;padding:11px 20px;border:0;border-radius:99px;font-weight:700}
+.back{background:transparent;color:var(--red);border:1px solid #d9b9b5;padding:10px 18px;border-radius:99px;margin-bottom:25px}
+.gift-content{margin-top:34px;text-align:left}
+.gift-content .panel{text-align:left}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:15px;background:#eee}
+.caption{font-size:.82rem;color:#8a7473;text-align:center;margin:12px 0 0}
+.music-card{text-align:center!important;background:linear-gradient(145deg,#fff9ef,#f5e7df)}
+.disc{width:170px;height:170px;border-radius:50%;margin:15px auto 22px;background:repeating-radial-gradient(circle,#252326 0 3px,#373238 4px 6px);display:grid;place-items:center;box-shadow:0 12px 28px #26151c40;position:relative}
+.disc:after{content:'';width:48px;height:48px;border-radius:50%;background:var(--gold);border:5px solid #fff0d0}
+.disc.playing{animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.track{font-weight:700;font-size:1.1rem;margin-bottom:5px}.artist{color:#8a7473;font-size:.9rem}
+.player-controls{display:flex;justify-content:center;align-items:center;gap:12px;margin:22px 0}
+.player-controls button{border:0;border-radius:50%;width:48px;height:48px;background:var(--red);color:white;font-size:1.1rem}
+.progress{width:min(400px,100%);accent-color:var(--red)}
+.letter{background:#fffaf0;border:1px solid #ead9b9;padding:clamp(24px,5vw,45px);border-radius:8px;box-shadow:0 12px 28px #48202b12;position:relative}
+.letter:before{content:'✦';position:absolute;right:22px;top:16px;color:var(--gold);font-size:1.5rem}
+.letter h3{font-size:2rem;color:var(--red);margin-bottom:20px}
+.letter p{line-height:1.9;color:#655052}
+.signature{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--red);margin-top:26px}
+footer{text-align:center;color:#927b78;font-size:.78rem;margin-top:40px}
+@media(max-width:650px){main{padding-top:25px}.gift-grid{grid-template-columns:1fr;max-width:390px;margin:28px auto}.gift-card{display:grid;grid-template-columns:90px 1fr;column-gap:12px;text-align:left;align-items:center;padding:16px}.gift-emoji{grid-row:1/4;font-size:4rem}.gift-card h3{margin:0 0 4px}.gift-card p{min-height:0;margin:0 0 10px}.open-btn{justify-self:start}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:145px}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main>
+  <section class="hero" id="welcome">
+    <div class="panel">
+      <span class="eyebrow"> HAPPY BIRTHDAY 🎂</span>
+      <div style="font-size:3rem;margin-top:18px">🎂😝🎉</div>
+      <img src="photo.jpg" alt="Cute dinosaur">
+      <h1>HAPPY BIRTHDAY</h1>
+      <p class="subtitle">sige try mo pindoton so no</p>
+      <p class="question">pwedi maki kawn nhak? hehehe 🙂</p>
+      <div class="actions">
+        <button class="btn yes" id="yesBtn">YES! 💗</button>
+        <button class="btn no" id="noBtn">No</button>
+      </div>
+      <p class="caption" id="hint">sige try mo pindoon so no.... 🎁</p>
+    </div>
+  </section>
+
+  <section class="gift-section hidden" id="gifts">
+    <div style="text-align:center">
+      <span class="eyebrow">Three little surprises</span>
+      <h2>Pili ka or start ka sa one pasunod-sunod</h2>
+      <p class="subtitle">pili ka one by one ayy bala kana kong uno gusto mo jn</p>
+    </div>
+    <div class="gift-grid">
+      <article class="gift-card"><span class="gift-emoji">🎁</span><h3>Gift One</h3><p>mga ano to pic.</p><button class="open-btn" data-gift="gallery">Open gift</button></article>
+      <article class="gift-card"><span class="gift-emoji">🎁</span><h3>Gift Two</h3><p>kawlay kaya mag reply diko lugod aram ibubutang ko.</p><button class="open-btn" data-gift="music">Open gift</button></article>
+      <article class="gift-card"><span class="gift-emoji">🎁</span><h3>Gift Three</h3><p>A few words straight from my heart.</p><button class="open-btn" data-gift="letter">Open gift</button></article>
+    </div>
+  </section>
+
+  <section class="gift-content hidden" id="gallery">
+    <button class="back" onclick="backToGifts()">← Back to gifts</button>
+    <div class="panel"><span class="eyebrow">Gift one · mga pic </span><h2>Little moments, big memories 📸</h2><p class="subtitle">A few moments I never want to forget.</p>
+      <div class="gallery">
+        <!-- Replace these image URLs with your own photo filenames, e.g. photos/photo1.jpg -->
+        <img src="photo1.jpg" alt="Our memory 1">
+<img src="photo2.jpg" alt="Our memory 2">
+<img src="photo3.jpg" alt="Our memory 3">
+<img src="photo4.jpg" alt="Our memory 4">
+<img src="photo5.jpg" alt="Our memory 5">
+<img src="photo6.jpg" alt="Our memory 6">
+      </div><p class="caption"> Wara ako maanap na pic nhak yan nlng <b>happy 15 birthday. KIM!! </b>  </p>
+    </div>
+  </section>
+
+  <section class="gift-content hidden" id="music">
+    <button class="back" onclick="backToGifts()">← Back to gifts</button>
+    <div class="panel music-card"><span class="eyebrow">Gift two · fav song mo?</span><h2>Press play and enjoy 🎶</h2>
+      <div class="disc" id="disc"></div><div class="track" id="trackName">birthday Song HAHAHHA</div><div class="artist">A little soundtrack for this moment</div>
+      <div class="player-controls">
+    <button id="playBtn" aria-label="Play or pause">▶</button>
+</div>
+
+<div style="display:flex;justify-content:space-between;max-width:400px;margin:10px auto;color:#8a7473;font-size:.8rem">
+    <span id="currentTime">0:00</span>
+    <span id="duration">0:00</span>
+</div>
+
+<input class="progress" id="progress" type="range" min="0" max="100" value="0">
+      <p class="caption">wish you have a great day nhak <b>happy birthday </b>pang ilan nabang happy birthday? HAHHAHA.</p>
+      <audio id="audio" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+    </div>
+  </section>
+
+  <section class="gift-content hidden" id="letter">
+    <button class="back" onclick="backToGifts()">← Back to gifts</button>
+    <div class="letter"><span class="eyebrow">Gift three · diko tlg aram sisabi ko dd nhak HAHAHHA</span>
+      <h3>To kim,</h3>
+      <p>Happy birthday</p>
+      <p>ready naba Graham ko dyan nhak? ayy HAHHAHA,Ano, wish you  a happy birthday and enjoy this day with a smile nhak, wala akong mabigay ehh kaya yadi nlang huhuhu gusto ko ibahon nmn this year nasaktohan nong birthday mo na maga code ako HHAAHA.</p>
+      <p>diko mn yadi kinta gigibon kong dko naraman na arani na birthday mo,and i want to thank you cozy moments, beautiful memories, and reasons to smile. Thank you for being you. I hope this little surprise makes you smile, even just a little, panis English HAHAH.</p>
+      <p>Wishing you a happy birthday 🎂 and advance merry Christmas🎄✨</p>
+      <div class="signature">With love, <span contenteditable="true">jmarkzyvv</span></div>
+      <p>follow niyo ko guys HAHAHHA</p>
+    </div>
+  </section>
+  <footer>BIRTHDAY GIFT KO NLNG TO NO MONEY NAKO EHH</footer>
+</main>
+
+<script>
+const welcome = document.getElementById('welcome');
+const gifts = document.getElementById('gifts');
+const yes = document.getElementById('yesBtn');
+const no = document.getElementById('noBtn');
+
+let yesScale = 1;
+
+// YES button
+yes.addEventListener('click', () => {
+    welcome.classList.add('hidden');
+    gifts.classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// NO button
+no.addEventListener('click', () => {
+    yesScale = Math.min(yesScale + 0.22, 2.2);
+    yes.style.transform = `scale(${yesScale})`;
+
+    if (yesScale >= 1.65) {
+        no.classList.add('hidden');
+        document.getElementById('hint').textContent =
+            'Looks like YES is the only choice now HAHAHHA. 💗';
+    }
+});
+
+// Gift navigation
+document.querySelectorAll('[data-gift]').forEach(button => {
+    button.addEventListener('click', () => {
+        gifts.classList.add('hidden');
+
+        document.getElementById(button.dataset.gift)
+            .classList.remove('hidden');
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+});
+
+function backToGifts() {
+    document.querySelectorAll('.gift-content').forEach(section => {
+        section.classList.add('hidden');
+    });
+
+    gifts.classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// MUSIC PLAYER
+const audio = document.getElementById('audio');
+const playBtn = document.getElementById('playBtn');
+const disc = document.getElementById('disc');
+const progress = document.getElementById('progress');
+
+const currentTimeDisplay = document.getElementById('currentTime');
+const durationDisplay = document.getElementById('duration');
+
+function formatTime(seconds) {
+    if (!Number.isFinite(seconds)) return '0:00';
+
+    const minutes = Math.floor(seconds / 60);
+    const secondsLeft = Math.floor(seconds % 60);
+
+    return minutes + ':' + String(secondsLeft).padStart(2, '0');
+}
+
+// Play and pause
+playBtn.addEventListener('click', async () => {
+    if (audio.paused) {
+        try {
+            await audio.play();
+        } catch (error) {
+            console.error('Music playback error:', error);
+
+            alert(
+                'Cannot play music. Please check that music.mp3 ' +
+                'is uploaded correctly.'
+            );
+        }
+    } else {
+        audio.pause();
+    }
+});
+
+// Update player appearance
+audio.addEventListener('play', () => {
+    playBtn.textContent = 'Ⅱ';
+    disc.classList.add('playing');
+});
+
+audio.addEventListener('pause', () => {
+    playBtn.textContent = '▶';
+    disc.classList.remove('playing');
+});
+
+// Load song duration
+audio.addEventListener('loadedmetadata', () => {
+    durationDisplay.textContent = formatTime(audio.duration);
+});
+
+// Update progress bar and current time
+audio.addEventListener('timeupdate', () => {
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        progress.value = (audio.currentTime / audio.duration) * 100;
+
+        currentTimeDisplay.textContent =
+            formatTime(audio.currentTime);
+    }
+});
+
+// Move through the song
+progress.addEventListener('input', () => {
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime =
+            (progress.value / 100) * audio.duration;
+    }
+});
+
+// Reset when song finishes
+audio.addEventListener('ended', () => {
+    playBtn.textContent = '▶';
+    disc.classList.remove('playing');
+    progress.value = 0;
+    currentTimeDisplay.textContent = '0:00';
+});
+
+// Detect missing or invalid MP3
+audio.addEventListener('error', () => {
+    console.error('Audio loading failed:', audio.error);
+});
+
+// SNOW EFFECT
+const snow = document.getElementById('snow');
+
+for (let i = 0; i < 34; i++) {
+    const flake = document.createElement('span');
+
+    flake.className = 'flake';
+    flake.textContent = '❄';
+    flake.style.left = Math.random() * 100 + '%';
+    flake.style.animationDuration = (7 + Math.random() * 10) + 's';
+    flake.style.animationDelay = (-Math.random() * 15) + 's';
+    flake.style.fontSize = (8 + Math.random() * 12) + 'px';
+
+    snow.appendChild(flake);
+}
+</script>
+
+</body>
+</html>
